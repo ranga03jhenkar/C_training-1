@@ -1,0 +1,1 @@
+// write a c programe to generate natural numbers
